@@ -34,7 +34,7 @@ RP-SAMだよ。ケーブル側がメスだよ。
 
 ### 同軸cableの延長はできるの？
 
-できたようだよ！こちらにまとめたよ！
+できたようだよ！[こちら](https://github.com/ondorela/ViveWireless/wiki/HTC-VIVE-Wireless-Adapter-%E3%82%A2%E3%83%B3%E3%83%86%E3%83%8A%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E5%BB%B6%E9%95%B7-cable-extension)にまとめたよ！
 
 ### 純正バッテリーの容量は？
 
