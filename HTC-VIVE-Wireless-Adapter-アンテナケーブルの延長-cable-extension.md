@@ -6,9 +6,11 @@ WiGigは60GHzと大変高周波なので減衰による影響が大きく、総�
 ## 成功した延長ケーブル work
 
 uxcell RP-SMAオス-PR-SMAメスケーブル　PR-SMAオス-PR-SMAメス　1mの長さ  
+**2本接続(2.0m)では失敗**
+
 https://www.amazon.co.jp/gp/product/B01JOH2X0E/  
 <img src="https://user-images.githubusercontent.com/35860588/48667133-0bd1b980-eb13-11e8-9f89-8e5e56f365e0.jpg" width=300> 
-  
+
 
 ## 失敗した延長ケーブル failure
 
