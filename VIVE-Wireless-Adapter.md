@@ -43,3 +43,9 @@ RP-SAMだよ。ケーブル側がメスだよ。
 ### 非純正のバッテリーは使える？
 
 使えるよ！QC3.0仕様である必要があるよ。[Anker PowerCore Speed 10000 QC ](https://www.amazon.co.jp/gp/product/B01JYK1NKW/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)なんかは、サイズもほぼ同じでVive Wireless Adapter付属のバッテリーホルダーにもなんとか収まったようだよ。
+
+### VIVE PRO EYEでは使えるの？
+
+使えるよ！視線トラッキング機能も問題ないよ！
+
+
